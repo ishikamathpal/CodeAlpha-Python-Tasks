@@ -19,7 +19,6 @@ print("💡 Hint:", hint)
 while lives > 0 and "_" in display:
     print("\nWord:", " ".join(display))
     print("❤️ Lives:", lives)
-
     guess = input("Enter a letter: ").lower()
 
     if len(guess) != 1 or not guess.isalpha():
